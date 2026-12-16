@@ -1,2 +1,2 @@
-print("Hello from main branch")
+print("Hello from main and feature branch")
 print("Goodbye")
